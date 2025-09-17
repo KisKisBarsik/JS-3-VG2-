@@ -1,0 +1,54 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.mainPart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    margin-bottom: 80px;
+}
+
+h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    margin: 10px;
+}
+
+p {
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    margin: 10px;
+}
+
+#input0, #input1, #input2, #input3, #input4, #input5, #input5_2, #input6, #input7, #input8 {
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(110, 110, 110);
+
+    border: 1px solid black;
+    border-radius: 10px;
+
+    outline: none;
+
+    margin: 15px;
+    padding: 8px;
+}
+
+#submit0, #submit1, #submit2, #submit3, #submit4, #submit5, #submit6, #submit7, #submit8 {
+    width: 90px;
+    background-color: black;
+
+    border: 1px solid black;
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+
+    padding: 8px;
+}
